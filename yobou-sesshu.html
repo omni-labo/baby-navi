@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>赤ちゃんの月齢と予防接種スケジュール｜生年月日から接種時期の目安を表示｜ベビー用品ナビ</title>
+<meta name="description" content="生年月日を入れるだけで現在の月齢と、定期予防接種（五種混合・肺炎球菌・B型肝炎・ロタウイルス・BCG・MR・水痘など）の標準的な接種時期の目安日を表示する無料ツールです。">
+<link rel="canonical" href="https://omni-labo.github.io/baby-navi/yobou-sesshu.html">
+<meta property="og:title" content="赤ちゃんの月齢と予防接種スケジュール｜接種時期の目安を無料表示">
+<meta property="og:description" content="生年月日から月齢と定期予防接種の標準的な接種時期の目安を表示します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omni-labo.github.io/baby-navi/yobou-sesshu.html">
+<meta property="og:site_name" content="ベビー用品ナビ">
+<style>
+.sim-form{display:grid;gap:1rem;margin:1.5rem 0}
+.sim-form label{font-weight:700;display:block;margin-bottom:.3rem}
+.sim-form input{width:100%;padding:.7rem;border:1px solid #ccc;border-radius:8px;font-size:1rem;box-sizing:border-box}
+.sim-result{background:#f7f5ef;border-radius:12px;padding:1.2rem;margin:1.5rem 0}
+.sim-result table{width:100%;border-collapse:collapse}
+.sim-result td,.sim-result th{padding:.5rem .3rem;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}
+.sim-age{font-size:1.3rem;font-weight:900}
+.sim-note{font-size:.85rem;color:#555}
+.sim-warn{background:#fff4e5;border:1px solid #e8c98a;border-radius:12px;padding:1rem 1.2rem;margin:1.5rem 0}
+</style>
+</head>
+<body>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">ベビー用品<span class="accent">ナビ</span><small>BABY GOODS NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>無料ツール</span><span class="sep">›</span><span>月齢と予防接種スケジュール</span>
+</nav>
+
+<span class="kicker">無料ツール</span>
+<h1 class="article-title">赤ちゃんの月齢と予防接種スケジュール｜生年月日から接種時期の目安を表示</h1>
+<p class="lede">生年月日を入れると、現在の月齢と定期予防接種の標準的な接種時期の目安日を表示します。入力内容はブラウザの中だけで計算され、送信されません。</p>
+<div class="byline">
+<span class="who">ベビーラボ編集部</span>
+<span>公開：2026年12月17日</span>
+</div>
+<p class="pr-note">※このページにはアフィリエイト広告（PR）が含まれます。</p>
+
+<div class="sim-warn">
+<p><strong>ご注意：</strong>このツールは接種時期の「目安」を表示するもので、医療判断ではありません。実際の接種日は、接種間隔や体調、自治体からの案内、かかりつけ医の指示に従ってください。接種が遅れている場合や不明な点は、お住まいの自治体とかかりつけ医にご確認ください。</p>
+</div>
+
+<div class="prose">
+<form class="sim-form" id="simForm">
+<div>
+<label for="birth">生年月日</label>
+<input type="date" id="birth">
+</div>
+</form>
+
+<div class="sim-result" id="result" aria-live="polite">
+<p>生年月日を入力すると、月齢と接種時期の目安が表示されます。</p>
+</div>
+
+<section>
+<h2>表示している接種時期の根拠</h2>
+<p>定期予防接種の標準的な接種時期をもとに、生後2か月から接種を始めた場合の目安日を計算しています。</p>
+<ul>
+<li><strong>生後2か月</strong>：五種混合1回目、小児用肺炎球菌1回目、B型肝炎1回目、ロタウイルス1回目</li>
+<li><strong>生後3か月</strong>：五種混合2回目、小児用肺炎球菌2回目、B型肝炎2回目、ロタウイルス2回目</li>
+<li><strong>生後4か月</strong>：五種混合3回目、小児用肺炎球菌3回目、ロタウイルス3回目（3回接種の製品の場合）</li>
+<li><strong>生後5〜8か月</strong>：BCG（標準的な接種時期。対象は1歳に至るまで）</li>
+<li><strong>生後7〜8か月</strong>：B型肝炎3回目（1回目から139日以上あける。対象は1歳に至るまで）</li>
+<li><strong>1歳</strong>：MR（麻しん・風しん）1期、水痘1回目、小児用肺炎球菌追加、五種混合追加（それぞれ必要な接種間隔を満たしたうえで）</li>
+<li><strong>1歳6か月ごろ</strong>：水痘2回目（1回目から標準的には6〜12か月の間隔）</li>
+<li><strong>3歳</strong>：日本脳炎1期初回（6〜28日の間隔で2回）、<strong>4歳</strong>：日本脳炎1期追加</li>
+<li>MR2期は5歳以上7歳未満で小学校就学前の1年間（年長）が対象です。就学時期で決まるため、このツールでは日付を表示していません。</li>
+</ul>
+<p>出典：厚生労働省「予防接種に関するよくある質問」および各自治体の定期予防接種案内（対象年齢・標準的な接種時期・接種間隔）。制度や対象年齢は変更されることがあるため、最新の案内は厚生労働省とお住まいの自治体でご確認ください。</p>
+<p>おむつのサイズの目安は<a href="omutsu-size.html">おむつのサイズアップ目安</a>、お出かけ用品は<a href="odekake.html">お出かけグッズの選び方</a>もあわせてご覧ください。</p>
+</section>
+</div>
+
+<section class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="omutsu-size.html">おむつのサイズアップ目安｜体重表記と漏れサインの見方<span class="arr">→</span></a></li>
+<li><a href="baby-clothes-size.html">赤ちゃんの服のサイズの目安<span class="arr">→</span></a></li>
+<li><a href="childseat.html">チャイルドシートの選び方｜6歳未満は義務、新生児タイプとISOFIX・適合確認の基本<span class="arr">→</span></a></li>
+</ul>
+</section>
+</main>
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">ベビー用品<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
+<p class="foot-note">Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note">© ベビーラボ編集部</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById("birth");
+  var result = document.getElementById("result");
+  // 標準的な接種時期（生後2か月から開始した場合の目安）。出典はページ内参照
+  var SCHEDULE = [
+    {months:2,  label:"生後2か月", items:"五種混合1回目／小児用肺炎球菌1回目／B型肝炎1回目／ロタウイルス1回目"},
+    {months:3,  label:"生後3か月", items:"五種混合2回目／小児用肺炎球菌2回目／B型肝炎2回目／ロタウイルス2回目"},
+    {months:4,  label:"生後4か月", items:"五種混合3回目／小児用肺炎球菌3回目／ロタウイルス3回目（3回接種の製品の場合）"},
+    {months:5,  label:"生後5〜8か月", items:"BCG（対象は1歳に至るまで）"},
+    {months:7,  label:"生後7〜8か月", items:"B型肝炎3回目（1回目から139日以上あける。対象は1歳に至るまで）"},
+    {months:12, label:"1歳", items:"MR1期／水痘1回目／小児用肺炎球菌追加／五種混合追加（必要な接種間隔を満たしたうえで）"},
+    {months:18, label:"1歳6か月ごろ", items:"水痘2回目（1回目から標準的には6〜12か月の間隔）"},
+    {months:36, label:"3歳", items:"日本脳炎1期初回（6〜28日の間隔で2回）"},
+    {months:48, label:"4歳", items:"日本脳炎1期追加"}
+  ];
+  function addMonths(date, months){
+    var d = new Date(date.getFullYear(), date.getMonth()+months, date.getDate());
+    if (d.getDate() !== date.getDate()) d.setDate(0); // 月末生まれの繰り上がり防止
+    return d;
+  }
+  function fmt(d){
+    return d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日";
+  }
+  function calc(){
+    if (!input.value) return;
+    var parts = input.value.split("-");
+    var birth = new Date(+parts[0], +parts[1]-1, +parts[2]);
+    var today = new Date(); today.setHours(0,0,0,0);
+    if (birth > today){
+      result.innerHTML = "<p>生年月日が未来の日付になっています。入力をご確認ください。</p>";
+      return;
+    }
+    var months = (today.getFullYear()-birth.getFullYear())*12 + (today.getMonth()-birth.getMonth());
+    if (today.getDate() < birth.getDate()) months--;
+    var days = Math.floor((today - birth)/86400000);
+    var ageText = months >= 12
+      ? Math.floor(months/12)+"歳"+(months%12)+"か月"
+      : months+"か月";
+    var html = "<p class=\"sim-age\">現在の月齢：" + ageText + "（生後" + days + "日）</p>";
+    html += "<table><tr><th>時期の目安</th><th>目安日</th><th>主な予防接種</th><th>状態</th></tr>";
+    SCHEDULE.forEach(function(s){
+      var d = addMonths(birth, s.months);
+      var status = d <= today ? "目安日を過ぎています" : "これから";
+      html += "<tr><td>"+s.label+"</td><td>"+fmt(d)+"ごろ</td><td>"+s.items+"</td><td>"+status+"</td></tr>";
+    });
+    html += "</table>";
+    html += "<p class=\"sim-note\">※目安日は標準的な接種時期から計算した参考日です。実際の接種は自治体の案内とかかりつけ医の指示に従ってください。「目安日を過ぎています」は未接種を意味するものではありません。母子健康手帳で接種済みかどうかをご確認ください。</p>";
+    result.innerHTML = html;
+  }
+  input.addEventListener("input", calc);
+  input.addEventListener("change", calc);
+})();
+</script>
+</body>
+</html>
