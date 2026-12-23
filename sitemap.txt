@@ -19,3 +19,8 @@ https://omni-labo.github.io/baby-navi/odekake.html
 https://omni-labo.github.io/baby-navi/policy.html
 https://omni-labo.github.io/baby-navi/yobou-sesshu.html
 https://omni-labo.github.io/baby-navi/milk-omutsu-cost.html
+https://omni-labo.github.io/baby-navi/rinyushoku-shoki-hiyo.html
+https://omni-labo.github.io/baby-navi/baby-gate.html
+https://omni-labo.github.io/baby-navi/childseat-kaiten.html
+https://omni-labo.github.io/baby-navi/stroller-keiryo.html
+https://omni-labo.github.io/baby-navi/dakko-koshi-belt.html
